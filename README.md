@@ -4,7 +4,7 @@
 
 Python · JavaScript · Web development
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0c2947?style=for-the-badge&logo=github&logoColor=7dd3fc)](https://daisy09-dev.github.io/Daisy09-dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0c2947?style=for-the-badge&logo=github&logoColor=7dd3fc)](https://syrah09.github.io/syrah09/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0c2947?style=for-the-badge&logo=linkedin&logoColor=7dd3fc)](https://www.linkedin.com/in/syrah-fundal-848396309/)
 [![WordPress](https://img.shields.io/badge/WordPress-Community-0c2947?style=for-the-badge&logo=wordpress&logoColor=7dd3fc)](https://profiles.wordpress.org/syrah44/)
 
@@ -26,9 +26,9 @@ Adapted from the open-source Subway Rush project, ROAD RUSH explores difficulty-
 
 **Stack:** JavaScript · Three.js · Web Audio API · PeerJS · Vercel
 
-[![Play](https://img.shields.io/badge/Play-ROAD_RUSH-0284c7?style=for-the-badge&logo=vercel)](https://lto-road-rush.vercel.app/)
-[![Source](https://img.shields.io/badge/Source-Code-0c2947?style=for-the-badge&logo=github)](https://github.com/Daisy09-dev/subway-surfers)
-[![Docs](https://img.shields.io/badge/Development-Documentation-0c2947?style=for-the-badge&logo=readthedocs)](https://github.com/Daisy09-dev/subway-surfers/blob/main/docs/DEVELOPMENT_DOCUMENTATION.md)
+[![Play](https://img.shields.io/badge/Play-ROAD_RUSH-0284c7?style=for-the-badge&logo=vercel)](https://syrah09.github.io/ROAD-RUSH-World-Engine/)
+[![Source](https://img.shields.io/badge/Source-Code-0c2947?style=for-the-badge&logo=github)](https://github.com/syrah09/subway-surfers)
+[![Docs](https://img.shields.io/badge/Development-Documentation-0c2947?style=for-the-badge&logo=readthedocs)](https://github.com/syrah09/subway-surfers/blob/main/docs/DEVELOPMENT_DOCUMENTATION.md)
 
 > AI-assisted educational prototype. Quiz content is unofficial; multiplayer and device-level gameplay still require verification. The development record explains implementation decisions and limitations.
 
@@ -36,14 +36,14 @@ Adapted from the open-source Subway Rush project, ROAD RUSH explores difficulty-
 
 | Project | What I explored | Technologies |
 | :--- | :--- | :--- |
-| [StudyCoach](https://github.com/Daisy09-dev/StudyCoach) | Study routines, equation-based timers and session tracking | JavaScript, Node.js |
-| [Study Timer App](https://github.com/Daisy09-dev/study_timer_App) | Collaborative desktop productivity application, OOP and layered design | Python, Tkinter, SQLite |
-| [Sign Language Study System](https://github.com/Daisy09-dev/SignLanguageStudySystem) | Learning modules, webcam practice and progress tracking | Flask, SQLite, OpenCV |
-| [Student Management System](https://github.com/Daisy09-dev/student-management-system-tkinter) | CRUD operations, validation and file persistence | Python, Tkinter |
-| [Web Quiz Collection](https://github.com/Daisy09-dev/web-quiz-collection) | Interactive programming quizzes and immediate feedback | HTML, CSS, JavaScript |
-| [DAISY09 Terminal](./terminal/README.md) | Personalized terminal animation and creative coding | Python, shell |
+| [StudyCoach](https://github.com/syrah09/StudyCoach) | Study routines, equation-based timers and session tracking | JavaScript, Node.js |
+| [Study Timer App](https://github.com/syrah09/study_timer_App) | Collaborative desktop productivity application, OOP and layered design | Python, Tkinter, SQLite |
+| [Sign Language Study System](https://github.com/syrah09/SignLanguageStudySystem) | Learning modules, webcam practice and progress tracking | Flask, SQLite, OpenCV |
+| [Student Management System](https://github.com/syrah09/student-management-system-tkinter) | CRUD operations, validation and file persistence | Python, Tkinter |
+| [Web Quiz Collection](https://github.com/syrah09/web-quiz-collection) | Interactive programming quizzes and immediate feedback | HTML, CSS, JavaScript |
+| [SYRAH09 Terminal](./terminal/README.md) | Personalized terminal animation and creative coding | Python, shell |
 
-[Browse all repositories →](https://github.com/Daisy09-dev?tab=repositories)
+[Browse all repositories →](https://github.com/syrah09?tab=repositories)
 
 ## Technical toolkit
 
@@ -64,7 +64,7 @@ I participated in WordCamp Philippines 2026, including Contribution Day and Word
 
 ## Creative corner
 
-[Explore my interactive ASCII portrait ↗](https://daisy09-dev.github.io/Daisy09-dev/) · [Terminal experiments ↗](./terminal/README.md)
+[Explore my interactive ASCII portrait ↗](https://syrah09.github.io/syrah09/) · [Terminal experiments ↗](./terminal/README.md)
 
 ## GitHub activity
 
@@ -77,7 +77,7 @@ I participated in WordCamp Philippines 2026, including Contribution Day and Word
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daisy09-dev/Daisy09-dev/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Daisy09-dev/Daisy09-dev/output/github-snake.svg" alt="Contribution snake" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Contribution snake" width="100%">
 </picture>
 </div>
