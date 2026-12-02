@@ -70,7 +70,7 @@ I participated in WordCamp Philippines 2026, including Contribution Day and Word
 
 <div align="center">
 <img src="./assets/contribution-radar.svg" alt="Contribution profile radar" width="58%">
-<img src="./assets/contribution-skyline.svg" alt="3D contribution skyline" width="100%">
+<img src="https://raw.githubusercontent.com/syrah09/syrah09/main/assets/sky-city.svg" alt="Mario rooftop contribution skyline" width="100%">
 </div>
 
 ### Contribution snake
