@@ -14,7 +14,7 @@ Python · JavaScript · Web development
 
 ## About me
 
-I'm a second-year BS Information Technology student in the Philippines, developing practical skills through coursework, personal experiments, and collaborative projects. I enjoy building interactive applications, understanding how systems work, and improving software through feedback and documentation.
+I'm a second-year BS Information Technology student in the Philippines. And I like to learn about my interests in software and hardware.
 
 My current focus is **web development, Python applications, databases, and software design**. I'm also exploring real-time browser interactions and open-source collaboration.
 
