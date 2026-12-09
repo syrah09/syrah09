@@ -70,16 +70,11 @@ I participated in WordCamp Philippines 2026, including Contribution Day and Word
 
 Follow **@syrah09** for updates on READRUSH, student projects, and WordPress documentation work.
 
-<div align="center">
-<img src="./assets/contribution-radar.svg" alt="Contribution profile radar" width="58%">
-<img src="https://raw.githubusercontent.com/syrah09/syrah09/main/assets/sky-city.svg" alt="Mario rooftop contribution skyline" width="100%">
-</div>
+<table>
+<tr><th>Activity tracker</th></tr>
+<tr><td align="center"><img src="./assets/contribution-radar.svg" alt="Contribution profile radar" width="65%"></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/syrah09/syrah09/main/assets/sky-city.svg" alt="Contribution skyline with Mario, ten companions and Pac-Man" width="100%"></td></tr>
+<tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Animated contribution snake" width="100%"></picture></td></tr>
+</table>
 
-### Contribution snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Contribution snake" width="100%">
-</picture>
-</div>
+The skyline switches between day and night using **Philippine Time (UTC+8)**.
