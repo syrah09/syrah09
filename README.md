@@ -77,4 +77,4 @@ Follow **@syrah09** for updates on READRUSH, student projects, and WordPress doc
 <tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Animated contribution snake" width="100%"></picture></td></tr>
 </table>
 
-The skyline switches between day and night using **Philippine Time (UTC+8)**.
+The skyline switches between day and night using
