@@ -68,7 +68,7 @@ I participated in WordCamp Philippines 2026, including Contribution Day and Word
 
 ## GitHub activity
 
-Follow **@syrah09** for updates on READRUSH, student projects, and WordPress documentation work.
+Follow for updates on READRUSH, student projects, and WordPress documentation work.
 
 <table>
 <tr><th>Activity tracker</th></tr>
