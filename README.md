@@ -14,11 +14,17 @@ Python · JavaScript · Web development
 
 ## About me
 
-I'm a second-year BS Information Technology student in the Philippines. And I like to learn about my interests in software and hardware.
+I'm Syrah, a second-year IT student in the Philippines. I build web apps and Python tools, and I’m learning how to write tests that catch the bugs people actually run into.
 
-My current focus is **web development, Python applications, databases, and software design**. I'm also exploring real-time browser interactions and open-source collaboration.
+## Open-source contributions
 
-Although, it looks like I have so much to do I get overwhelmed and ends up do nothing sometime. Tech world is really fun tho.
+| Merged pull request | What changed |
+| :--- | :--- |
+| [MForce #389](https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/pull/389) | Added a GitHub Actions check that flags broken relative links and images in Markdown and shows contributors where to fix them. |
+| [DeckStream #147](https://github.com/hffgzktbcc-blip/deckstream/pull/147) | Made the setup command visible for manual copying when the browser blocks clipboard access. |
+| [DeckStream #132](https://github.com/hffgzktbcc-blip/deckstream/pull/132) | Added accessible search errors and a Retry button, and stopped late responses from replacing newer results. |
+
+[See all my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Asyrah09+is%3Amerged)
 
 ## Featured project — READRUSH
 
@@ -79,4 +85,4 @@ Follow for updates on READRUSH, student projects, and WordPress documentation wo
 <tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Animated contribution snake" width="100%"></picture></td></tr>
 </table>
 
-The skyline switches between day and night using
+The skyline uses Manila time for its day and night scenes. The radar shows the past year of activity visible to the profile workflow.

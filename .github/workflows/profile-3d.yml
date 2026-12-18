@@ -4,9 +4,11 @@ on:
   push:
     paths:
       - scripts/refresh_skyline.mjs
+      - scripts/contribution_radar.py
+      - README.md
       - .github/workflows/profile-3d.yml
   schedule:
-    - cron: "0 * * * *"
+    - cron: "13,43 * * * *"
 permissions:
   contents: write
 concurrency:
@@ -24,12 +26,16 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
       - name: Refresh custom skyline from generated data
         run: node scripts/refresh_skyline.mjs
+      - name: Refresh contribution radar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/contribution_radar.py
       - name: Commit generated 3D assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/ assets/sky-city.svg
+          git add profile-3d-contrib/ assets/sky-city.svg assets/contribution-radar.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Update 3D GitHub contribution calendar"
+            git commit -m "Refresh contribution radar and skyline"
             git push
           fi
