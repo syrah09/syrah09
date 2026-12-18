@@ -18,6 +18,8 @@ I'm a second-year BS Information Technology student in the Philippines. And I li
 
 My current focus is **web development, Python applications, databases, and software design**. I'm also exploring real-time browser interactions and open-source collaboration.
 
+Although, it looks like I have so much to do I get overwhelmed and ends up do nothing sometime. Tech world is really fun tho.
+
 ## Featured project — READRUSH
 
 **An educational 3D endless runner that combines arcade gameplay with road-safety learning.**
