@@ -16,15 +16,7 @@ Python · JavaScript · Web development
 
 I'm Syrah, a second-year IT student in the Philippines. I build web apps and Python tools, and I’m learning how to write tests that catch the bugs people actually run into.
 
-## Open-source contributions
 
-| Merged pull request | What changed |
-| :--- | :--- |
-| [MForce #389](https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/pull/389) | Added a GitHub Actions check that flags broken relative links and images in Markdown and shows contributors where to fix them. |
-| [DeckStream #147](https://github.com/hffgzktbcc-blip/deckstream/pull/147) | Made the setup command visible for manual copying when the browser blocks clipboard access. |
-| [DeckStream #132](https://github.com/hffgzktbcc-blip/deckstream/pull/132) | Added accessible search errors and a Retry button, and stopped late responses from replacing newer results. |
-
-[See all my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Asyrah09+is%3Amerged)
 
 ## Featured project — READRUSH
 
