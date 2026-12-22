@@ -1,3 +1,4 @@
+import argparse
 import math
 import random
 import shutil
@@ -7,7 +8,8 @@ import time
 RAIN = "我爱你永远星光心动梦想"
 DURATION = 7
 FPS = 15
-ESC = "\033["
+ENTER = "\033[?1049h\033[?25l"
+LEAVE = "\033[0m\033[?25h\033[?1049l"
 
 def inside(x, y, angle):
     front = abs(math.cos(angle))
@@ -35,27 +37,29 @@ def inside(x, y, angle):
 
     return head or muzzle or ears or body or feet
 
-def main():
+def main(loop=False):
     if not sys.stdout.isatty():
         return
 
     start = time.monotonic()
     drops = {}
-    sys.stdout.write("\033[?25l")
-
     try:
+        # Keep the animation off the shell screen in compatible terminals.
+        sys.stdout.write(ENTER)
         while True:
             elapsed = time.monotonic()-start
-            if elapsed >= DURATION:
+            if elapsed >= DURATION and not loop:
                 break
 
             cols, rows = shutil.get_terminal_size((80,24))
-            cols = max(12, cols)
-            rows = max(6, rows)
+            if cols < 12 or rows < 6:
+                # Wait for a resize instead of wrapping lines in a tiny pane.
+                time.sleep(1/FPS)
+                continue
 
             # Chinese characters occupy two terminal columns.
-            cw = max(1, cols//2)
-            h = max(1, rows-1)
+            cw = cols//2
+            h = rows-1
 
             # Reinitialize rain when terminal is resized
             if len(drops) != cw:
@@ -89,7 +93,7 @@ def main():
             left = (cw-cap_w)//2
             top = (h-cap_h)//2
 
-            angle = 2*math.pi*(elapsed/DURATION)
+            angle = 2*math.pi*((elapsed % DURATION)/DURATION)
 
             for iy in range(cap_h):
                 for ix in range(cap_w):
@@ -133,11 +137,15 @@ def main():
             sys.stdout.flush()
             time.sleep(1/FPS)
 
+    except KeyboardInterrupt:
+        # Ctrl+C is the normal way to stop a continuous run.
+        pass
     finally:
-        sys.stdout.write(
-            "\033[0m\033[?25h\033[H\033[2J"
-        )
+        sys.stdout.write(LEAVE)
         sys.stdout.flush()
 
+
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Run the DAISY09 terminal animation.")
+    parser.add_argument("--loop", action="store_true", help="Repeat until Ctrl+C")
+    main(loop=parser.parse_args().loop)
