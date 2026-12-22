@@ -1,24 +1,25 @@
 # DAISY09 Cyberpunk Terminal
 
-A macOS Terminal animation featuring:
+A rotating capybara appears in a curtain of neon-blue Chinese characters. The demo runs for seven seconds by default and adjusts to the size of your terminal.
 
-- Full-screen neon-blue Chinese character rain
-- A rotating capybara made from Chinese typography
-- Automatic terminal-size detection
-- A seven-second animated sequence
+## Run from the repository root
 
-## Run
+Use Python 3.6 or later and a Unicode terminal with a font that displays Chinese characters. No extra packages are required.
 
-```bash
-python3 fullscreen.py
+```sh
+python3 terminal/fullscreen.py
 ```
 
-## Loop continuously
+For continuous playback, run this command and press **Ctrl+C** to stop.
 
-```bash
-while true; do python3 fullscreen.py; done
+```sh
+python3 terminal/fullscreen.py --loop
 ```
 
-Stop with Control+C.
+The animation uses the alternate screen on compatible terminals, so your previous shell output returns when it ends. It skips drawing in panes smaller than 12 columns by 6 rows. Enlarge the pane if the screen looks blank. Redirected output stays empty.
 
-Requires Python 3 and a Unicode-capable terminal.
+## Run the tests
+
+```sh
+python3 -m unittest discover -s terminal -p 'test_*.py'
+```
