@@ -8,7 +8,7 @@
 <polygon points="240.0,70.0 316.1,125.3 287.0,214.7 193.0,214.7 163.9,125.3" fill="none" stroke="#30363d"/>
 <line x1="240" y1="150" x2="240.0" y2="70.0" stroke="#30363d"/>
 <text x="240.0" y="28.0" font-size="13">Commits</text>
-<text x="240.0" y="46.0" font-size="15" fill="#7dd3fc">321</text>
+<text x="240.0" y="46.0" font-size="15" fill="#7dd3fc">322</text>
 <line x1="240" y1="150" x2="316.1" y2="125.3" stroke="#30363d"/>
 <text x="356.0" y="112.3" font-size="13">Issues</text>
 <text x="356.0" y="130.3" font-size="15" fill="#7dd3fc">1</text>
