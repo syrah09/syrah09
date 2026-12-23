@@ -19,8 +19,7 @@ I'm Syrah, a second-year IT student in the Philippines. I build web apps and Pyt
 
 
 ## Featured project — READRUSH
-
-**An educational 3D endless runner that combines arcade gameplay with road-safety learning.**
+What if studying can also be fun? I developed READRUSH, an educational tool and intertainment also.
 
 Adapted from the open-source Subway Rush project, READRUSH explores difficulty-based quizzes, motorcycle pursuit, animated meme-style obstacle attacks, synthesized audio, and peer-to-peer multiplayer rooms.
 
