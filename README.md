@@ -1,7 +1,5 @@
 <div align="center">
 
-### Syrah Fundal · BS Information Technology
-
 Python · JavaScript · Web development
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0c2947?style=for-the-badge&logo=github&logoColor=7dd3fc)](https://fundal-final-project.vercel.app/)
