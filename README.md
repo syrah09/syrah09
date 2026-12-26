@@ -10,7 +10,7 @@ Python · JavaScript · Web development
 
 ---
 
-## About me
+
 
 I'm Syrah, a second-year IT student in the Philippines. I build web apps and Python tools, and I’m learning how to write tests that catch the bugs people actually run into.
 
