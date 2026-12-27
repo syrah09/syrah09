@@ -74,4 +74,4 @@ Follow for updates on READRUSH, student projects, and WordPress documentation wo
 <tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Animated contribution snake" width="100%"></picture></td></tr>
 </table>
 
-The skyline uses Manila time for its day and night scenes. The radar shows the past year of activity visible to the profile workflow.
+The radar shows the past year of activity visible to the profile workflow.
