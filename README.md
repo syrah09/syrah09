@@ -1,77 +1,82 @@
-<div align="center">
+# SY
 
-Python · JavaScript · Web development
+**Software development · Open-source contributions · IT support**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0c2947?style=for-the-badge&logo=github&logoColor=7dd3fc)](https://fundal-final-project.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0c2947?style=for-the-badge&logo=linkedin&logoColor=7dd3fc)](https://www.linkedin.com/in/syrah-fundal-848396309/)
-[![WordPress](https://img.shields.io/badge/WordPress-Community-0c2947?style=for-the-badge&logo=wordpress&logoColor=7dd3fc)](https://profiles.wordpress.org/syrah44/)
+Second-year BSIT student at Filamer Christian University, Philippines. I build educational web applications and Python tools, and contribute tested bug fixes, accessibility improvements and technical documentation to open-source projects. My goal is to become a dependable software developer with a strong foundation in debugging, software quality and IT support.
 
-</div>
+[Professional portfolio](https://syrah-fundal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/syrah-fundal-848396309/) · [WordPress](https://profiles.wordpress.org/syrah44/)
+
+> Change is constant.
 
 ---
 
-
-
-I'm Syrah, a second-year IT student in the Philippines. I build web apps and Python tools, and I’m learning how to write tests that catch the bugs people actually run into.
-
-
-
-## Featured project — READRUSH
-What if studying can also be fun? I developed READRUSH, an educational tool and intertainment also.
-
-Adapted from the open-source Subway Rush project, READRUSH explores difficulty-based quizzes, motorcycle pursuit, animated meme-style obstacle attacks, synthesized audio, and peer-to-peer multiplayer rooms.
-
-**Stack:** JavaScript · Three.js · Web Audio API · PeerJS · Vercel
-
-[![Play](https://img.shields.io/badge/Play-READRUSH-0284c7?style=for-the-badge&logo=vercel)](https://readrush-game.vercel.app/)
-[![Source](https://img.shields.io/badge/Source-Code-0c2947?style=for-the-badge&logo=github)](https://github.com/syrah09/ROAD-RUSH-World-Engine)
-[![Docs](https://img.shields.io/badge/Development-Documentation-0c2947?style=for-the-badge&logo=readthedocs)](https://github.com/syrah09/ROAD-RUSH-World-Engine/blob/main/docs/DEVELOPMENT_DOCUMENTATION.md)
-
-> AI-assisted educational prototype. Quiz content is unofficial; multiplayer and device-level gameplay still require verification. The development record explains implementation decisions and limitations.
-
-## Selected work
-
-| Project | What I explored | Technologies |
-
-| [StudyCoach](https://fundal-final-project.vercel.app/projects/#studycoach) | Study routines, equation-based timers and session tracking | JavaScript, Node.js |
-| [Study Timer App](https://fundal-final-project.vercel.app/projects/#study-timer) | Collaborative desktop productivity application, OOP and layered design | Python, Tkinter, SQLite |
-| [Sign Language Study System](https://fundal-final-project.vercel.app/projects/#sign-language) | Learning modules, webcam practice and progress tracking | Flask, SQLite, OpenCV |
-| Student Management System | CRUD operations, validation and file persistence | Python, Tkinter |
-| Web Quiz Collection | Interactive programming quizzes and immediate feedback | HTML, CSS, JavaScript |
-| [DAISY09 Terminal](./terminal/README.md) | Personalized terminal animation and creative coding | Python, shell |
-
-[Project directory →](https://fundal-final-project.vercel.app/projects/) · [Browse all repositories →](https://github.com/syrah09?tab=repositories)
-
 ## Technical toolkit
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | ![Python](https://img.shields.io/badge/Python-161b22?logo=python&logoColor=3776AB) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?logo=javascript) ![HTML](https://img.shields.io/badge/HTML-161b22?logo=html5) ![CSS](https://img.shields.io/badge/CSS-161b22?logo=css&logoColor=60a5fa) |
-| Frameworks & UI | ![Flask](https://img.shields.io/badge/Flask-161b22?logo=flask) ![React](https://img.shields.io/badge/React-161b22?logo=react) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?logo=tailwindcss) `Tkinter` |
-| Backend & data | ![Node.js](https://img.shields.io/badge/Node.js-161b22?logo=nodedotjs) ![Express](https://img.shields.io/badge/Express-161b22?logo=express) ![SQLite](https://img.shields.io/badge/SQLite-161b22?logo=sqlite&logoColor=60a5fa) |
-| Tools | ![Git](https://img.shields.io/badge/Git-161b22?logo=git) ![GitHub](https://img.shields.io/badge/GitHub-161b22?logo=github) ![Vercel](https://img.shields.io/badge/Vercel-161b22?logo=vercel) `VS Code` |
+- **Programming & web:** Python, JavaScript, TypeScript, HTML, CSS, SQL
+- **Frontend & interfaces:** React, Tailwind CSS, Three.js, Tkinter
+- **Backend & databases:** Flask, Node.js, Express, REST APIs, SQLite, PostgreSQL
+- **Development & quality:** Git, GitHub, GitHub Actions, Vercel, VS Code, Figma; regression testing, accessibility checks and technical documentation
+- **IT support foundations:** Help desk workflows, issue documentation, systematic troubleshooting and remote support concepts
 
-**Currently studying:** OOP, data structures, REST APIs, software design and testing.
+**Learning focus:** Data structures, object-oriented design, reliable testing and maintainable applications.
 
-## Community & collaboration
+## Featured projects
 
-I participated in WordCamp Philippines 2026, including Contribution Day and WordPress Training/Community Team activities. I'm interested in contributing to open-source projects, learning from other developers, and making technical information easier to understand.
+### [READRUSH](https://github.com/syrah09/ROAD-RUSH-World-Engine) — Educational browser game
 
-[Training Team meeting notes](https://make.wordpress.org/training/2026/09/21/training-team-meeting-recap-15th-september-2026/) · [My Learn WordPress documentation patch](https://github.com/syrah09/Learn/commit/63adfa08acbcb21cf4d842e0c14c231e58df5a7b) · [WordPress profile](https://profiles.wordpress.org/syrah44/) · [LinkedIn](https://www.linkedin.com/in/syrah-fundal-848396309/)
+- Adapted an open-source 3D runner into a road-safety study game with difficulty-based quizzes and progress tracking.
+- Explored animated obstacles, browser audio and peer-to-peer multiplayer. Added regression tests for game logic and improved CI coverage.
+- **Stack:** JavaScript, Three.js, Web Audio API, PeerJS, Vercel
+- [Live demo](https://readrush-game.vercel.app/) · [Source](https://github.com/syrah09/ROAD-RUSH-World-Engine) · [Development documentation](https://github.com/syrah09/ROAD-RUSH-World-Engine/blob/main/docs/DEVELOPMENT_DOCUMENTATION.md)
 
-## Creative corner
+<sub>AI-assisted educational prototype. Quiz content is unofficial; multiplayer and device-level gameplay still require verification.</sub>
 
-[Explore my interactive ASCII portrait ↗](https://syrah09.github.io/syrah09/) · [Terminal experiments ↗](./terminal/README.md)
+### Other selected work
 
-## GitHub activity
+- **[CampusCare AI](https://github.com/syrah09/Smart-Campus-IT-Support)** — Student team project manager; designed IT help desk workflows, incident priorities and response targets.
+- **[StudyCoach](https://fundal-final-project.vercel.app/projects/#studycoach)** — React and Node.js study routines, timers and session tracking.
+- **[Study Timer App](https://fundal-final-project.vercel.app/projects/#study-timer)** — Python, Tkinter and SQLite desktop productivity tool.
+- **[Sign Language Study System](https://fundal-final-project.vercel.app/projects/#sign-language)** — Flask, SQLite and OpenCV learning modules, webcam practice and progress tracking.
+- **Student Management System** — Python/Tkinter CRUD, validation and file persistence.
 
-Follow for updates on READRUSH, student projects, and WordPress documentation work.
+[Project directory](https://syrah-fundal.vercel.app/projects/) · [All repositories](https://github.com/syrah09?tab=repositories)
+
+## Open-source contributions
+
+My previous contributions include Python and JavaScript bug fixes, regression tests, web accessibility and CI/documentation improvements across DeckStream, MForce and WordPress learning resources.
+
+- **DeckStream:** [Search retry](https://github.com/hffgzktbcc-blip/deckstream/pull/132), [clipboard fallback](https://github.com/hffgzktbcc-blip/deckstream/pull/147) and [queue cancellation error handling](https://github.com/hffgzktbcc-blip/deckstream/pull/328) — merged.
+- **MForce Enhanced Framework:** [Markdown link checks](https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/pull/389), [keyboard focus](https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/pull/392) and [image-alternative tests](https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/pull/410) — merged.
+- **WordPress:** [Learn documentation patch](https://github.com/syrah09/Learn/commit/63adfa08acbcb21cf4d842e0c14c231e58df5a7b) and [Training Team participation](https://make.wordpress.org/training/2026/09/21/training-team-meeting-recap-15th-september-2026/).
+
+## Education & credentials
+
+- **BS Information Technology** — Filamer Christian University, in progress.
+- **IT Customer Support Basics** — Cisco Networking Academy, course completion, December 23, 2026.
+- **Programming (Python) Level III** — TESDA Certificate of Training, 298 hours, September 2025.
+- **WordCamp Philippines** — Community conference and Contribution Day participation, 2026.
+
+## Community, creative work & GitHub activity
 
 <table>
-<tr><th>Activity tracker</th></tr>
-<tr><td align="center"><img src="./assets/contribution-radar.svg" alt="Contribution profile radar" width="65%"></td></tr>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/syrah09/syrah09/main/assets/sky-city.svg" alt="Contribution skyline with Mario, ten companions and Pac-Man" width="100%"></td></tr>
-<tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Animated contribution snake" width="100%"></picture></td></tr>
+<tr>
+<th align="left">Open-source community</th>
+<th align="left">Creative corner</th>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://profiles.wordpress.org/syrah44/">WordPress contributor profile</a><br>
+<a href="https://github.com/syrah09?tab=repositories">Explore repositories</a><br>
+<a href="https://github.com/syrah09/ROAD-RUSH-World-Engine/pull/5">READRUSH collaboration</a>
+</td>
+<td valign="top">
+<a href="https://syrah09.github.io/syrah09/">Interactive ASCII portrait</a><br>
+<a href="./terminal/README.md">DAISY09 terminal experiments</a>
+</td>
+</tr>
+<tr><th colspan="2">Contribution activity</th></tr>
+<tr><td colspan="2" align="center"><img src="./assets/contribution-radar.svg" alt="Contribution profile radar" width="65%"></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/syrah09/syrah09/main/assets/sky-city.svg" alt="Animated contribution skyline" width="100%"></td></tr>
+<tr><td colspan="2" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/syrah09/syrah09/output/github-snake.svg" alt="Animated contribution snake" width="100%"></picture></td></tr>
 </table>
-
-The radar shows the past year of activity visible to the profile workflow.
+<sub>The radar reflects the past year of activity visible to the profile workflow.</sub>
