@@ -32,7 +32,7 @@ Adapted from the open-source Subway Rush project, READRUSH explores difficulty-b
 ## Selected work
 
 | Project | What I explored | Technologies |
-| :--- | :--- | :--- |
+
 | [StudyCoach](https://fundal-final-project.vercel.app/projects/#studycoach) | Study routines, equation-based timers and session tracking | JavaScript, Node.js |
 | [Study Timer App](https://fundal-final-project.vercel.app/projects/#study-timer) | Collaborative desktop productivity application, OOP and layered design | Python, Tkinter, SQLite |
 | [Sign Language Study System](https://fundal-final-project.vercel.app/projects/#sign-language) | Learning modules, webcam practice and progress tracking | Flask, SQLite, OpenCV |
