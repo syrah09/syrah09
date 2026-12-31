@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310" width="480" height="310">
-<rect x="1" y="1" width="478" height="308" rx="14" fill="#21192E" stroke="#514268"/>
-<g font-family="Arial,sans-serif" fill="#E6DCF6" text-anchor="middle">
+<rect x="1" y="1" width="478" height="308" rx="14" fill="#11173B" stroke="#405297"/>
+<g font-family="Arial,sans-serif" fill="#E3E6FF" text-anchor="middle">
 <text x="18" y="24" text-anchor="start" font-size="13" font-weight="bold">Past year</text>
-<polygon points="240.0,130.0 259.0,143.8 251.8,166.2 228.2,166.2 221.0,143.8" fill="none" stroke="#514268"/>
-<polygon points="240.0,110.0 278.0,137.6 263.5,182.4 216.5,182.4 202.0,137.6" fill="none" stroke="#514268"/>
-<polygon points="240.0,90.0 297.1,131.5 275.3,198.5 204.7,198.5 182.9,131.5" fill="none" stroke="#514268"/>
-<polygon points="240.0,70.0 316.1,125.3 287.0,214.7 193.0,214.7 163.9,125.3" fill="none" stroke="#514268"/>
-<line x1="240" y1="150" x2="240.0" y2="70.0" stroke="#514268"/>
+<polygon points="240.0,130.0 259.0,143.8 251.8,166.2 228.2,166.2 221.0,143.8" fill="none" stroke="#405297"/>
+<polygon points="240.0,110.0 278.0,137.6 263.5,182.4 216.5,182.4 202.0,137.6" fill="none" stroke="#405297"/>
+<polygon points="240.0,90.0 297.1,131.5 275.3,198.5 204.7,198.5 182.9,131.5" fill="none" stroke="#405297"/>
+<polygon points="240.0,70.0 316.1,125.3 287.0,214.7 193.0,214.7 163.9,125.3" fill="none" stroke="#405297"/>
+<line x1="240" y1="150" x2="240.0" y2="70.0" stroke="#405297"/>
 <text x="240.0" y="28.0" font-size="13">Commits</text>
-<text x="240.0" y="46.0" font-size="15" fill="#C0C8FF">346</text>
-<line x1="240" y1="150" x2="316.1" y2="125.3" stroke="#514268"/>
+<text x="240.0" y="46.0" font-size="15" fill="#79CCFF">346</text>
+<line x1="240" y1="150" x2="316.1" y2="125.3" stroke="#405297"/>
 <text x="356.0" y="112.3" font-size="13">Issues</text>
-<text x="356.0" y="130.3" font-size="15" fill="#C0C8FF">5</text>
-<line x1="240" y1="150" x2="287.0" y2="214.7" stroke="#514268"/>
+<text x="356.0" y="130.3" font-size="15" fill="#79CCFF">5</text>
+<line x1="240" y1="150" x2="287.0" y2="214.7" stroke="#405297"/>
 <text x="311.7" y="248.7" font-size="13">Pull requests</text>
-<text x="311.7" y="266.7" font-size="15" fill="#C0C8FF">42</text>
-<line x1="240" y1="150" x2="193.0" y2="214.7" stroke="#514268"/>
+<text x="311.7" y="266.7" font-size="15" fill="#79CCFF">42</text>
+<line x1="240" y1="150" x2="193.0" y2="214.7" stroke="#405297"/>
 <text x="168.3" y="248.7" font-size="13">Reviews</text>
-<text x="168.3" y="266.7" font-size="15" fill="#C0C8FF">1</text>
-<line x1="240" y1="150" x2="163.9" y2="125.3" stroke="#514268"/>
+<text x="168.3" y="266.7" font-size="15" fill="#79CCFF">1</text>
+<line x1="240" y1="150" x2="163.9" y2="125.3" stroke="#405297"/>
 <text x="124.0" y="112.3" font-size="13">Repos created</text>
-<text x="124.0" y="130.3" font-size="15" fill="#C0C8FF">20</text>
-<polygon points="240.0,70.0 263.3,142.4 270.2,191.6 234.4,157.7 200.4,137.1" fill="#A6A7F7" fill-opacity=".22" stroke="#B9AEFF" stroke-width="2"/>
-<text x="240" y="292" font-size="11" fill="#BDB0D1">Log scale · 2026-12-31 · Manila</text></g></svg>
+<text x="124.0" y="130.3" font-size="15" fill="#79CCFF">20</text>
+<polygon points="240.0,70.0 263.3,142.4 270.2,191.6 234.4,157.7 200.4,137.1" fill="#246BFF" fill-opacity=".54" stroke="#ADABFF" stroke-width="2"/>
+<text x="240" y="292" font-size="11" fill="#BDC5F3">Log scale · 2026-12-31 · Manila</text></g></svg>
