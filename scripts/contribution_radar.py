@@ -30,20 +30,20 @@ def render(stats, date):
         return ' '.join(point(i, radius) for i, radius in enumerate(radii))
 
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310" width="480" height="310">',
-           '<rect x="1" y="1" width="478" height="308" rx="14" fill="#0d1117" stroke="#30363d"/>',
-           '<g font-family="Arial,sans-serif" fill="#c9d1d9" text-anchor="middle">',
+           '<rect x="1" y="1" width="478" height="308" rx="14" fill="#21192E" stroke="#514268"/>',
+           '<g font-family="Arial,sans-serif" fill="#E6DCF6" text-anchor="middle">',
            '<text x="18" y="24" text-anchor="start" font-size="13" font-weight="bold">Past year</text>']
     for r in (20, 40, 60, 80):
-        svg.append(f'<polygon points="{polygon([r]*5)}" fill="none" stroke="#30363d"/>')
+        svg.append(f'<polygon points="{polygon([r]*5)}" fill="none" stroke="#514268"/>')
     for i, (label, value) in enumerate(zip(FIELDS, values)):
         x, y = point(i, 80).split(',')
         lx, ly = point(i, 122).split(',')
-        svg.extend([f'<line x1="240" y1="150" x2="{x}" y2="{y}" stroke="#30363d"/>',
+        svg.extend([f'<line x1="240" y1="150" x2="{x}" y2="{y}" stroke="#514268"/>',
                     f'<text x="{lx}" y="{ly}" font-size="13">{label}</text>',
-                    f'<text x="{lx}" y="{float(ly)+18}" font-size="15" fill="#7dd3fc">{value}</text>'])
+                    f'<text x="{lx}" y="{float(ly)+18}" font-size="15" fill="#C0C8FF">{value}</text>'])
     shape = polygon([80 * math.log1p(v) / scale for v in values])
-    svg.append(f'<polygon points="{shape}" fill="#38bdf8" fill-opacity=".22" stroke="#58a6ff" stroke-width="2"/>')
-    svg.append(f'<text x="240" y="292" font-size="11" fill="#a4b0bf">Log scale · {date} · Manila</text></g></svg>')
+    svg.append(f'<polygon points="{shape}" fill="#A6A7F7" fill-opacity=".22" stroke="#B9AEFF" stroke-width="2"/>')
+    svg.append(f'<text x="240" y="292" font-size="11" fill="#BDB0D1">Log scale · {date} · Manila</text></g></svg>')
     return '\n'.join(svg) + '\n'
 
 

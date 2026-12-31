@@ -18,7 +18,7 @@ def decorate(path):
     ms=int(duration.group(1)[:-2])
     layer=ET.SubElement(root,tag("g"),{"id":"skyblue-snake-companions"})
     css=[]
-    for j,(color,delay) in enumerate([("#38bdf8",.075),("#a5eaff",.17)]):
+    for j,(color,delay) in enumerate([("#A6A7F7",.075),("#D5C3FF",.17)]):
         for i in reversed(range(7 if j==0 else 5)):
             name=f"comp{j}_{i}"
             lag=round(ms*(delay+i*.009))
@@ -26,8 +26,8 @@ def decorate(path):
             g=ET.SubElement(layer,tag("g"),{"class":name})
             ET.SubElement(g,tag("circle"),{"cx":"8","cy":"8","r":str(5.6-i*.32 if j==0 else 4.4-i*.28),"fill":color})
             if i==0:
-                for x in (6,10): ET.SubElement(g,tag("circle"),{"cx":str(x),"cy":"6","r":"1.1","fill":"#07304a"})
-    for name, delay, markup in [["ghost",0.29,"<path d=\"M2 13V7a6 6 0 0 1 12 0v6l-3-2-3 2-3-2Z\" fill=\"#f9a8d4\"/><circle cx=\"6\" cy=\"7\" r=\"1.5\" fill=\"#17263a\"/><circle cx=\"10\" cy=\"7\" r=\"1.5\" fill=\"#17263a\"/>"],["pac",0.4,"<path d=\"M14 4A7 7 0 1 0 14 12L8 8Z\" fill=\"#facc15\"/><circle cx=\"8\" cy=\"4\" r=\"1\" fill=\"#17263a\"/>"]]:
+                for x in (6,10): ET.SubElement(g,tag("circle"),{"cx":str(x),"cy":"6","r":"1.1","fill":"#2F2048"})
+    for name, delay, markup in [["ghost",0.29,"<path d=\"M2 13V7a6 6 0 0 1 12 0v6l-3-2-3 2-3-2Z\" fill=\"#f9a8d4\"/><circle cx=\"6\" cy=\"7\" r=\"1.5\" fill=\"#302141\"/><circle cx=\"10\" cy=\"7\" r=\"1.5\" fill=\"#302141\"/>"],["pac",0.4,"<path d=\"M14 4A7 7 0 1 0 14 12L8 8Z\" fill=\"#facc15\"/><circle cx=\"8\" cy=\"4\" r=\"1\" fill=\"#302141\"/>"]]:
         css.append(f".friend-{name}{{animation:s0 {ms}ms linear -{ms-round(ms*delay)}ms infinite;}}")
         friend=ET.SubElement(layer,tag("g"),{"class":"friend-"+name})
         for child in ET.fromstring('<g xmlns="'+SVG+'">'+markup+'</g>'):
@@ -38,7 +38,7 @@ def decorate(path):
         for child in ET.fromstring('<g xmlns="'+SVG+'">'+"<path d=\"M8 4C2 0 0 8 4 12Q8 15 12 12C16 8 14 0 8 4Z\" fill=\"#ef4444\"/><path d=\"M8 4V1\" stroke=\"#a16207\" stroke-width=\"1.5\"/><path d=\"M8 3Q10 -1 13 1Q12 4 8 3\" fill=\"#4ade80\"/>"+'</g>'):
             fruit.append(child)
     css.append("@keyframes fruitblink{0%,85%{opacity:1}90%,100%{opacity:0}}")
-    layer.append(ET.fromstring("<g xmlns=\"http://www.w3.org/2000/svg\" transform=\"translate(320 -27)\" font-family=\"Arial,sans-serif\"><rect width=\"210\" height=\"22\" rx=\"5\" fill=\"#17263a\" stroke=\"#58a6ff\"/><text x=\"105\" y=\"15\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e0f2fe\">Hi! Feel free to explore my repos.</text></g>"))
+    layer.append(ET.fromstring("<g xmlns=\"http://www.w3.org/2000/svg\" transform=\"translate(320 -27)\" font-family=\"Arial,sans-serif\"><rect width=\"210\" height=\"22\" rx=\"5\" fill=\"#302141\" stroke=\"#BBA9F0\"/><text x=\"105\" y=\"15\" text-anchor=\"middle\" font-size=\"11\" fill=\"#F4E9FF\">Hi! Feel free to explore my repos.</text></g>"))
     style.text+="/* companion-sync */"+"".join(css)
     tree.write(path,encoding="unicode")
 if __name__=="__main__":
