@@ -29,7 +29,7 @@
       <circle cx="0" cy="-65" r="3.8" fill="#A9B8FF" stroke="none"/><circle cx="57" cy="33" r="3.8" fill="#D7BDF5" stroke="none"/><circle cx="-57" cy="33" r="3.8" fill="#A9B8FF" stroke="none"/>
     </g>
     <g font-family="sans-serif">
-      <text x="64" y="68" font-size="17" font-weight="bold" letter-spacing="3" fill="#C9BAF8">BS INFORMATION TECHNOLOGY</text>
+      <text x="64" y="68" font-size="17" font-weight="bold" letter-spacing="3" fill="#C9BAF8">OPEN SOURCE CONTRIBUTOR </text>
       <text x="60" y="144" font-size="64" font-weight="bold" letter-spacing="-1.6" fill="#F6F1FF">Syrah</text>
       <text x="64" y="187" font-size="27" fill="#D5CCFF">Security · Node.js · Game development</text>
       <circle cx="71" cy="233" r="5" fill="#CABAF9"/>
