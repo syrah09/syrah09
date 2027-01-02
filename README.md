@@ -9,7 +9,7 @@
 
 ## About me
 
-I'm Syrah (SY), a second-year BSIT student at Filamer Christian University in the Philippines. Building systems taught me how much time goes into debugging, and I found that the part I enjoy most is investigating why something fails, where it might be vulnerable, and how to verify the fix.
+I'm Syrah call me (SY), a second-year BSIT student at Filamer Christian University in the Philippines. Building systems taught me how much time goes into debugging, and I found that the part I enjoy most is investigating why something fails, where it might be vulnerable, and how to verify the fix.
 
 ## What I'm focusing on
 
